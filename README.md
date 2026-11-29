@@ -64,7 +64,7 @@ Requires **Python 3.x** with:
 
 ```
 pandas, numpy, matplotlib, seaborn, geopandas, contextily,
-plotly, pyarrow, scikit-learn, statsmodels
+plotly, scikit-learn, statsmodels
 ```
 
 Install:
