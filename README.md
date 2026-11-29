@@ -70,7 +70,7 @@ plotly, scikit-learn, statsmodels
 Install:
 
 ```
-pip install pandas numpy matplotlib seaborn geopandas contextily plotly pyarrow scikit-learn statsmodels
+pip install pandas numpy matplotlib seaborn geopandas contextily plotly scikit-learn statsmodels
 ```
 
 ### 2. Get the raw data
