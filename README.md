@@ -29,7 +29,6 @@ The dataset was made publicly available to promote transparency and allow resear
 
 Importantly, the dataset represents recorded arrests rather than all crimes committed. An arrest does not necessarily mean that the arrested individual was guilty of the alleged offense.
 
-*Source: Footnote and Data Dictionary of NYPD Arrest Data.*
 
 ### Dataset 2 — NYPD Complaint Data (Historic)
 
@@ -41,7 +40,6 @@ Its purpose is to provide public access to reported crime information, allowing 
 
 However, the dataset only captures incidents recorded by the NYPD. Crimes that are never reported or recorded are not represented.
 
-*Source: Footnote and Data Dictionary of NYPD Complaint Data.*
 
 ## Repository Structure
 
