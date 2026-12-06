@@ -23,13 +23,13 @@ The project pursues two goals:
 
 Published in 2018 by the NYPD, containing historical arrest records dating back to 2006. Data comes from NYPD administrative records reviewed by the Office of Management Analysis and Planning, updated periodically and extended annually. It represents recorded arrests, not all crimes committed - an arrest does not imply guilt.
 
-<div><iframe title="NYPD Arrests Data (Historic)" width="500" height="425" src="https://data.cityofnewyork.us/w/8h9b-rp9u" frameborder="0" tabindex="0" scrolling="no"></iframe><p><a href="https://tylertech.com" target="_blank">Powered by Tyler Technologies.</a></p></div>
+**Source:** [NYC Open Data - NYPD Arrests Data (Historic)](https://data.cityofnewyork.us/d/8h9b-rp9u)
 
 ### Dataset 2 - NYPD Complaint Data (Historic)
 
 Published in 2016 by the NYPD, containing historical felony, misdemeanor and violation complaints. Data comes from official complaint records reviewed by the Office of Management Analysis and Planning. It only captures incidents recorded by the NYPD - unreported or unrecorded crimes are not represented.
 
-<div><iframe title="NYPD Complaint Data Historic" width="500" height="425" src="https://data.cityofnewyork.us/w/qgea-i56i" frameborder="0" tabindex="0" scrolling="no"></iframe><p><a href="https://tylertech.com" target="_blank">Powered by Tyler Technologies.</a></p></div>
+**Source:** [NYC Open Data - NYPD Complaint Data (Historic)](https://data.cityofnewyork.us/d/qgea-i56i)
 
 ## Repository Structure
 
